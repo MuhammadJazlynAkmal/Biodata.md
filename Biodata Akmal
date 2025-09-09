@@ -1,0 +1,11 @@
+public class Tugas2 
+{ 
+    public static void main(String args[])
+    {
+    System.out.println("Nama : Akmal");
+    System.out.println("Gender : Laki laki");
+    System.out.println("Alamat : Banyuwangi");
+    System.out.println("Tanggal Lahir : 13");
+    }    
+    
+}
